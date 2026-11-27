@@ -1,0 +1,7 @@
+equipment_id,tag_number,project_id,discipline_id,equipment_type,description,vendor_id,design_pressure,design_temperature,material_grade,equipment_status
+1,P-101,1,1,Pump,Centrifugal water pump,1.0,12.5,80,SS316,Approved
+3,V-101,1,1,Pressure Vessel,Chemical storage vessel,3.0,25.0,150,SA516,Approved
+4,M-101,1,2,Motor,Industrial electric motor,1.0,,60,Cast Iron,Approved
+5,FT-101,1,3,Transmitter,Flow measurement transmitter,4.0,10.0,90,SS316,Pending
+8,E-101,1,2,Electrical Panel,Main distribution panel,3.0,,45,Steel,Approved
+10,PIPE-101,1,4,Pipeline,Process water pipeline,4.0,8.0,75,Carbon Steel,Under Review

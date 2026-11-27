@@ -1,0 +1,9 @@
+document_id,tag_number,document_type,revision_number,submission_status,vendor_id
+1,P-101,Equipment Datasheet,A,Approved,1
+2,P-101,Technical Drawing,B,Submitted,1
+3,P-102,Equipment Datasheet,A,Pending,2
+4,V-101,Equipment Datasheet,A,Approved,3
+5,FT-101,Instrument Datasheet,A,Submitted,4
+6,XV-101,Technical Drawing,A,Missing,2
+7,M-101,Motor Specification,A,Approved,1
+8,PIPE-101,Piping Isometric Drawing,B,Pending,4

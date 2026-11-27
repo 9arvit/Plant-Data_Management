@@ -1,0 +1,9 @@
+tag_number,issue_code,issue_description,severity,affected_records
+P-101,DUPLICATE_TAG,Equipment tag appears more than once,High,2
+PT-101,MISSING_VENDOR,Vendor information is missing,Medium,1
+XV-101,MISSING_MATERIAL,Material specification is missing,Medium,1
+P-102,INVALID_PRESSURE,Design pressure must be greater than zero,High,1
+P-103,INVALID_PRESSURE,Design pressure must be greater than zero,High,1
+P-102,DOCUMENT_PENDING,Document submission status: Pending,Medium,1
+XV-101,DOCUMENT_MISSING,Document submission status: Missing,Medium,1
+PIPE-101,DOCUMENT_PENDING,Document submission status: Pending,Medium,1
