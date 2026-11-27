@@ -56,7 +56,7 @@ data/processed/           Curated equipment and findings CSVs
 sap-hana-cloud-design/    Conceptual HANA schema, mapping and workflow
 jaspersoft/               Report setup notes and future report artefacts
 docs/                     Data dictionary and project notes
-screenshots/              Add genuine screenshots of your own execution
+screenshots/              Screenshots of execution
 ```
 
 ## Run locally / reproduce
